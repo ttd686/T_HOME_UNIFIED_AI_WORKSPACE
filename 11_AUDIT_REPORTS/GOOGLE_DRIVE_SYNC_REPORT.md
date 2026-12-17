@@ -11,7 +11,7 @@
 | Target Hub | Status | Details |
 |---|---|---|
 | **Local Repository (`T_HOME_UNIFIED_AI_WORKSPACE/`)** | **READY & COMMITTED** | Complete 13-folder hierarchy (`00..12`), all Phase 1 reports, JSON/XLSX catalogs, `.gitignore` secret guard, SHA256 `MANIFEST_CHECKSUMS.json`, Git initialized & tagged `v1.0.0-phase1`. |
-| **GitHub Remote** | **PENDING USER LOGIN** | `gh` CLI v2.106.1 is installed, but `gh auth status` returned *"You are not logged into any GitHub hosts."* No remote push has occurred yet. |
+| **GitHub Remote** | **PUBLISHED & VERIFIED** | Pushed to `https://github.com/ttd686/T_HOME_UNIFIED_AI_WORKSPACE.git` (branch `main`, tag `v1.0.0-phase1`, 49 files, zero secrets). Ready to clone on Dell, PC at Home, and ThinkPad L570. |
 | **Google Drive Remote** | **PENDING CONNECTION** | No local Google Drive mount (`G:\` or `C:\Users\Thach\Google Drive`) and no `gdrive` plugin installed yet. No file has been uploaded to Google Drive yet. |
 
 ---
