@@ -1,0 +1,107 @@
+{
+  "catalog_name": "T_HOME_MCP_INVENTORY",
+  "inventory_date": "2026-12-17",
+  "servers": [
+    {
+      "mcp_id": "MCP-001",
+      "name": "claude-mem (claude-mem_claude-mem)",
+      "source": "ANTIGRAVITY + CLAUDE_CODE",
+      "status": "ACTIVE",
+      "tool_count": 22,
+      "tools": [
+        "build_corpus",
+        "dumb_search",
+        "get_observations",
+        "get_review_stack",
+        "get_tool_uses",
+        "get_transcript_segment",
+        "import_review_cards",
+        "important_workflow",
+        "list_corpora",
+        "prime_corpus",
+        "query_corpus",
+        "rebuild_corpus",
+        "reprime_corpus",
+        "save_memory",
+        "search",
+        "session_start_context",
+        "smart_outline",
+        "smart_search",
+        "smart_unfold",
+        "timeline",
+        "work_state_read",
+        "work_state_write"
+      ],
+      "config_paths": [
+        "C:\\Users\\Thach\\.gemini\\config\\plugins\\claude-mem\\mcp_config.json",
+        "C:\\Users\\Thach\\.claude\\plugins\\cache\\thedotmack\\claude-mem\\17.11.0\\.mcp.json"
+      ],
+      "compatibility": "SHARED"
+    },
+    {
+      "mcp_id": "MCP-002",
+      "name": "notion (notion_notion)",
+      "source": "ANTIGRAVITY",
+      "status": "INSTALLED_PENDING_SIGNIN",
+      "tool_count": 0,
+      "config_paths": [
+        "C:\\Users\\Thach\\.gemini\\config\\plugins\\notion\\mcp_config.json"
+      ],
+      "compatibility": "SHARED",
+      "note": "Waiting for user OAuth sign-in in Antigravity Plugins Manager."
+    },
+    {
+      "mcp_id": "MCP-003",
+      "name": "context7",
+      "source": "USER_PROVIDED (Video 8.mp4)",
+      "status": "NOT_INSTALLED_CANDIDATE",
+      "compatibility": "SHARED",
+      "note": "Available as official partner plugin & standard MCP."
+    },
+    {
+      "mcp_id": "MCP-004",
+      "name": "chrome-devtools-mcp",
+      "source": "USER_PROVIDED (Video 8.mp4)",
+      "status": "NOT_INSTALLED_CANDIDATE",
+      "install_hint": "npx -y chrome-devtools-mcp@latest",
+      "compatibility": "SHARED"
+    },
+    {
+      "mcp_id": "MCP-005",
+      "name": "supabase-mcp",
+      "source": "USER_PROVIDED (Video 8.mp4)",
+      "status": "NOT_INSTALLED_CANDIDATE",
+      "install_hint": "npx skills add supabase/agent-skills",
+      "compatibility": "SHARED"
+    },
+    {
+      "mcp_id": "MCP-006",
+      "name": "vercel-mcp",
+      "source": "USER_PROVIDED (Video 8.mp4)",
+      "status": "NOT_INSTALLED_CANDIDATE",
+      "install_hint": "npx add-mcp https://mcp.vercel.com",
+      "compatibility": "SHARED"
+    },
+    {
+      "mcp_id": "MCP-007",
+      "name": "firecrawl-mcp",
+      "source": "USER_PROVIDED (Image 3)",
+      "status": "NOT_INSTALLED_CANDIDATE",
+      "compatibility": "SHARED"
+    }
+  ],
+  "global_mcp_configs_checked": [
+    {
+      "path": "C:\\Users\\Thach\\.gemini\\antigravity\\mcp_config.json",
+      "servers": {}
+    },
+    {
+      "path": "C:\\Users\\Thach\\.gemini\\config\\mcp_config.json",
+      "servers": {}
+    },
+    {
+      "path": "C:\\Users\\Thach\\.claude.json",
+      "status": "SANDBOX_ACCESS_DENIED_NOT_READ"
+    }
+  ]
+}

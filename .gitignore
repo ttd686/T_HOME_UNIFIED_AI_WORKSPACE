@@ -1,0 +1,30 @@
+# Secret & Credential Protection (Mandatory)
+.env
+.env.*
+*secret*
+*credential*
+*credentials*
+*token*
+*cookie*
+*password*
+*.key
+*.pem
+*.p12
+*.pfx
+.claude.json
+.credentials.json
+
+# Local Runtime / Caches / Databases
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+*.log
+*.tmp
+~$*.xlsx
+Thumbs.db
+.DS_Store

@@ -1,0 +1,64 @@
+# CLAUDE CODE / CLAUDE AI INVENTORY REPORT (NGUỒN C)
+- **Dự án:** T HOME – UNIFIED AI WORKSPACE
+- **Ngày kiểm kê:** 2026-12-17
+- **CLI đã cài:** `claude.EXE` v**2.1.332** (`C:\Users\Thach\AppData\Local\Microsoft\WinGet\Packages\Anthropic.ClaudeCode_Microsoft.Winget.Source_8wekyb3d8bbwe\claude.EXE`)
+- **Tổng số Skill active kiểm kê được từ Claude Code:** **50** (1 User Skill `orca-cli` + 15 Account-Synced Skills + 34 Plugin Skills trong `claude-mem@thedotmack` v17.11.0)
+- **Skill trong thùng rác (`.claude/skills/.trash` — không tính vào active):** 7 (`import-memory`, `chrome-browser`, `built-in-browser`, `computer-use`, `morning`, `deep-research`, `docs`)
+- **Plugin đã cài (`installed_plugins.json`):** `claude-mem@thedotmack` v17.11.0 (scope: `user`), Marketplace: `thedotmack` (`github: thedotmack/claude-mem`)
+- **Hooks đã cài (`~/.claude/settings.json`):** 16 sự kiện hook gọi `C:\Users\Thach\.orca\agent-hooks\orca-agent-hook.exe claude` + `statusLine` (`claude-statusline.cmd`).
+- **Tài liệu & Bot cấu hình liên quan:** `C:\Users\Thach\.orca\bots\t-ai\` (`AGENTS.md`, `CLAUDE.md`, `MEMORY.md`, `SOUL.md`, `bot.json`) và `Z:\VG apps\Tool\TLAB-MEDIA-STUDIO\CLAUDE_CODE_HANDOVER.md`.
+- **Thư mục chưa tồn tại ở cấp user:** `~/.claude/agents`, `~/.claude/commands`, `~/.claude/hooks`, `~/.claude/rules`, `%APPDATA%\Claude`.
+- **Thành phần bị giới hạn quyền đọc nội dung trong sandbox:** `C:\Users\Thach\.claude.json`, `C:\Users\Thach\.claude\.credentials.json` (cố ý bỏ qua), và nội dung 14/15 file trong `skills/synced` (đã đọc trực tiếp `xlsx` 106 dòng + `orca-cli` 64 dòng + `mem-search` 231 dòng).
+
+| Skill ID | Tên | Phân loại nguồn | Tương thích | Trạng thái kiểm tra | Trùng lặp | Đường dẫn gốc |
+|---|---|---|---|---|---|---|
+| `TH-0085` | **orca-cli** | `claude_user_skill` | `SHARED` | `VERIFIED_VIA_HOST_READ` | `DUP-033` | `C:\Users\Thach\.claude\skills\orca-cli\SKILL.md` |
+| `TH-0086` | **android-widget-builder** | `claude_synced_skill` | `CLAUDE_ONLY` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\android-widget-builder\SKILL.md` |
+| `TH-0087` | **built-in-browser** | `claude_synced_skill` | `CLAUDE_ONLY` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\built-in-browser\SKILL.md` |
+| `TH-0088` | **chrome-browser** | `claude_synced_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\chrome-browser\SKILL.md` |
+| `TH-0089` | **computer-use** | `claude_synced_skill` | `CLAUDE_ONLY` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\computer-use\SKILL.md` |
+| `TH-0090` | **deep-research** | `claude_synced_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\deep-research\SKILL.md` |
+| `TH-0091` | **docs** | `claude_synced_skill` | `SHARED` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\docs\SKILL.md` |
+| `TH-0092` | **docx** | `claude_synced_skill` | `SHARED` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\docx\SKILL.md` |
+| `TH-0093` | **google-workspace** | `claude_synced_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\google-workspace\SKILL.md` |
+| `TH-0094` | **import-memory** | `claude_synced_skill` | `CLAUDE_ONLY` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\import-memory\SKILL.md` |
+| `TH-0095` | **iphone-widget-builder** | `claude_synced_skill` | `CLAUDE_ONLY` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\iphone-widget-builder\SKILL.md` |
+| `TH-0096` | **morning** | `claude_synced_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\morning\SKILL.md` |
+| `TH-0097` | **pdf** | `claude_synced_skill` | `SHARED` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\pdf\SKILL.md` |
+| `TH-0098` | **pptx** | `claude_synced_skill` | `SHARED` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\pptx\SKILL.md` |
+| `TH-0099` | **skill-creator** | `claude_synced_skill` | `SHARED` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\skill-creator\SKILL.md` |
+| `TH-0100` | **xlsx** | `claude_synced_skill` | `SHARED` | `VERIFIED_VIA_HOST_READ` | `DUP-051` | `C:\Users\Thach\.claude\skills\synced\cd4e88e2-2afa-492a-b10e-10b7a2852a62_41db880b-f287-4f35-9996-a763f7c16f7c\xlsx\SKILL.md` |
+| `TH-0101` | **2026** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\2026\SKILL.md` |
+| `TH-0102` | **agent-cost-report** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-001` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\agent-cost-report\SKILL.md` |
+| `TH-0103` | **babysit** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-002` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\babysit\SKILL.md` |
+| `TH-0104` | **backup-setup** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-003` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\backup-setup\SKILL.md` |
+| `TH-0105` | **build** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-004` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\build\SKILL.md` |
+| `TH-0106` | **build-and-release** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-005` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\build-and-release\SKILL.md` |
+| `TH-0107` | **ccs-align** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-006` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\ccs-align\SKILL.md` |
+| `TH-0108` | **childhood** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-007` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\childhood\SKILL.md` |
+| `TH-0109` | **cloud-sync** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-008` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\cloud-sync\SKILL.md` |
+| `TH-0110` | **codex-setup** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\codex-setup\SKILL.md` |
+| `TH-0111` | **design-is** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-009` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\design-is\SKILL.md` |
+| `TH-0112` | **do** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-010` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\do\SKILL.md` |
+| `TH-0113` | **gbrain** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\gbrain\SKILL.md` |
+| `TH-0114` | **handoff** | `claude_plugin_skill` | `SHARED` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-013` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\handoff\SKILL.md` |
+| `TH-0115` | **how-it-works** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-014` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\how-it-works\SKILL.md` |
+| `TH-0116` | **knowledge-agent** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-015` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\knowledge-agent\SKILL.md` |
+| `TH-0117` | **learn-codebase** | `claude_plugin_skill` | `SHARED` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-016` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\learn-codebase\SKILL.md` |
+| `TH-0118` | **make-plan** | `claude_plugin_skill` | `SHARED` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-017` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\make-plan\SKILL.md` |
+| `TH-0119` | **mem-search** | `claude_plugin_skill` | `SHARED` | `VERIFIED_VIA_HOST_READ` | `DUP-018` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\mem-search\SKILL.md` |
+| `TH-0120` | **mode-creator** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-019` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\mode-creator\SKILL.md` |
+| `TH-0121` | **oh-my-issues** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-032` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\oh-my-issues\SKILL.md` |
+| `TH-0122` | **owner-goals** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-034` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\owner-goals\SKILL.md` |
+| `TH-0123` | **pathfinder** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-035` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\pathfinder\SKILL.md` |
+| `TH-0124` | **release** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-036` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\release\SKILL.md` |
+| `TH-0125` | **request-progress** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-037` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\request-progress\SKILL.md` |
+| `TH-0126` | **screenpipe** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-038` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\screenpipe\SKILL.md` |
+| `TH-0127` | **set-mode** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_DIR_SANDBOX_CONTENT_LOCKED` | `—` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\set-mode\SKILL.md` |
+| `TH-0128` | **smart-explore** | `claude_plugin_skill` | `SHARED` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-039` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\smart-explore\SKILL.md` |
+| `TH-0129` | **standup** | `claude_plugin_skill` | `SHARED` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-040` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\standup\SKILL.md` |
+| `TH-0130` | **timeline-report** | `claude_plugin_skill` | `SHARED` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-041` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\timeline-report\SKILL.md` |
+| `TH-0131` | **version-bump** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-043` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\version-bump\SKILL.md` |
+| `TH-0132` | **weekly-digests** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-048` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\weekly-digests\SKILL.md` |
+| `TH-0133` | **what-the** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-049` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\what-the\SKILL.md` |
+| `TH-0134` | **wowerpoint** | `claude_plugin_skill` | `ADAPTABLE` | `VERIFIED_VIA_PORTABLE_MIRROR` | `DUP-050` | `C:\Users\Thach\.claude\plugins\cache\thedotmack\claude-mem\17.11.0\skills\wowerpoint\SKILL.md` |

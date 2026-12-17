@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "project": "T HOME - UNIFIED AI WORKSPACE",
+  "devices": [
+    {
+      "device_id": "L570-MASTER",
+      "role": "MASTER_CONTROL_PLANE",
+      "os": "Linux / Windows",
+      "agents_installed": ["n8n", "claude-code", "antigravity"],
+      "approved_skill_sets": ["SHARED"],
+      "last_sync_commit": "",
+      "last_sync_utc": ""
+    },
+    {
+      "device_id": "DELL-COMPANY-WORKER",
+      "role": "WORKER",
+      "os": "Windows",
+      "agents_installed": ["claude-code", "antigravity", "orca"],
+      "approved_skill_sets": ["SHARED", "CLAUDE_ONLY", "ANTIGRAVITY_ONLY"],
+      "last_sync_commit": "",
+      "last_sync_utc": ""
+    },
+    {
+      "device_id": "HOME-PC-STANDBY",
+      "role": "BACKUP_STANDBY_WORKSTATION",
+      "os": "Windows",
+      "agents_installed": ["claude-code", "antigravity", "orca"],
+      "approved_skill_sets": ["SHARED", "CLAUDE_ONLY", "ANTIGRAVITY_ONLY"],
+      "last_sync_commit": "",
+      "last_sync_utc": ""
+    }
+  ]
+}
