@@ -1,0 +1,12 @@
+{
+  "skill_id": "TH-SHARED-001",
+  "name": "t-home-dispatcher",
+  "version": "1.0.0",
+  "compatibility": "SHARED",
+  "approval_status": "APPROVED",
+  "entrypoint": "SKILL.md",
+  "related_cli": ["python", "git", "orca", "claude"],
+  "related_mcp": [],
+  "license": "MIT",
+  "description": "Split complex requests into isolated subtasks and dispatch across Claude Code, Antigravity, Codex, and L570 workers with worktree isolation and cross-AI QA."
+}
